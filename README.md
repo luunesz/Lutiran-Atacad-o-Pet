@@ -1,1 +1,0 @@
-# Lutiran-Atacad-o-Pet
